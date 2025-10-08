@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Admin Dashboard</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f6f9;
+            padding: 40px;
+        }
+
+        .dashboard {
+            max-width: 800px;
+            margin: auto;
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 0 15px rgba(0,0,0,0.1);
+        }
+
+        .dashboard h1 {
+            text-align: center;
+            color: #333;
+            margin-bottom: 30px;
+        }
+
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 25px;
+        }
+
+        .stat {
+            background: #667eea;
+            color: white;
+            padding: 20px;
+            border-radius: 8px;
+            text-align: center;
+        }
+
+        .stat h2 {
+            font-size: 24px;
+            margin-bottom: 10px;
+        }
+
+        .stat p {
+            font-size: 18px;
+        }
+    </style>
+</head>
+<body>
+<div class="dashboard">
+    <h1>Admin Dashboard</h1>
+    <div class="stats">
+        <div class="stat">
+            <h2>Total Users</h2>
+            <p>{{ total_users }}</p>
+        </div>
+        <div class="stat">
+            <h2>Total Employees</h2>
+            <p>{{ total_employees }}</p>
+        </div>
+        <div class="stat">
+            <h2>Total Issues</h2>
+            <p>{{ total_issues }}</p>
+        </div>
+        <div class="stat">
+            <h2>Pending Issues</h2>
+            <p>{{ pending_issues }}</p>
+        </div>
+        <div class="stat">
+            <h2>Resolved Issues</h2>
+            <p>{{ resolved_issues }}</p>
+        </div>
+    </div>
+</div>
+</body>
+</html>

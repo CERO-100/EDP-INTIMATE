@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dashboard</title>
+    {% load static %}
+    <link rel="stylesheet" href="{% static 'myapp/style.css' %}">
+</head>
+<body>
+    <h1>Welcome, {{ user.username }}</h1>
+    <p>You are now logged in!</p>
+
+    {% if user.is_superuser %}
+        <p><a href="{% url 'admin_dashboard' %}">Go to Admin Dashboard</a></p>
+    {% endif %}
+
+</body>
+</html>
